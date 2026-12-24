@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou o Cauã
 
-<!--
-**caualages/caualages** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de tecnologia em Cotia, SP. Estou começando em TI e programação e crio projetos com inteligência artificial.
 
-Here are some ideas to get you started:
+## Projetos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Assistente de voz para Windows:** comandado por voz. Eu idealizo, direciono e testo; o código é gerado por IA.
+- **Agentes de conteúdo:** time de agentes de IA para uma empresa de eventos.
+
+## Estudando em 2027
+
+Excel, Power BI, Python e Git.
+
+## Contato
+
+caualagesp@gmail.com
